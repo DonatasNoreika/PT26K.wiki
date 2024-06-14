@@ -1,4 +1,4 @@
-Sveiki atvykę į šį Python 10 paskaitų kursą
+Sveiki atvykę Python 10 paskaitų kursą
 
 Štai šio kurso temų planas:
 
