@@ -32,4 +32,5 @@ Sveiki atvykę į šį Python 10 paskaitų kursą
 * [Grafinės sąsajos (GUI) kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/Grafin%C4%97s-s%C4%85sajos-(GUI)-k%C5%ABrimas)
 
 10 diena
-Atsiskaitymas, paskutinė paskaita! :)
+
+Atsiskaitymai, paskutinė paskaita! :)
