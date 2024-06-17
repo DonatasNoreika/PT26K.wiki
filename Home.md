@@ -34,6 +34,8 @@ Sveiki atvykę Python 10 paskaitų kursą
 
 9 diena
 * [Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
+* [Web Scraping](https://github.com/robotautas/kursas/wiki/Beautiful-Soup)
+* [Web Scraping 2](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
 * [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
 
 10 diena
