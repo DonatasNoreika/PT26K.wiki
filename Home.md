@@ -37,4 +37,4 @@ Sveiki atvykę Python 10 paskaitų kursą
 * [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
 
 10 diena
-Atsiskaitymai, paskutinė paskaita! :)
+* Atsiskaitymai, paskutinė paskaita! :)
