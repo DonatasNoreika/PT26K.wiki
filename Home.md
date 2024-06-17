@@ -1,6 +1,4 @@
-Sveiki atvykę Python 10 paskaitų kursą
-
-Štai šio kurso temų planas:
+Preliminarus Python 10 paskaitų kurso planas:
 
 1 diena
 * [Įžanga](https://github.com/DonatasNoreika/python1lygis/wiki/%C4%AE%C5%BEanga)
